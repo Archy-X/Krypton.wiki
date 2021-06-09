@@ -4,6 +4,7 @@
 * `every_join` - Whether players should be prompted by a captcha every time they join the game. If false, only new players will have a captcha.
 * `enable_fail_kick` - Whether players who fail the captcha a certain amount of times should be kicked from the game
 * `fail_kick_max_attempts` - The maximum number of failed attempts until a player gets kicked. Only applies if enable_fail_kick is true
+* `enable_on_startup` - Whether captchas should be enabled or disabled when the server starts
 * `map:`
   * `code_length` - How many characters long the captcha map code should be
   * `use_numbers` - Whether numbers (0-9) should be in the code
